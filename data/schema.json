@@ -1,0 +1,54 @@
+{
+  "repo": "dating-apps-reviews-tinder-bumble-hinge",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "dating_app_reviews_sentiment.parquet",
+      "rows": 10709,
+      "bytes": 642483,
+      "columns": [
+        {
+          "column": "app_name",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "review_text",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "rating",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "sentiment",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "is_satisfied",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "review_word_count",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "review_char_len",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "thumbs_up",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "posted_at",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column9",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 1000
+    }
+  ]
+}
